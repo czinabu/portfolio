@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Caleb Zinabu · The Hangar</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Neon Trench and Power Trip, two browser games Caleb Zinabu builds with Three.js. Both are playable online.">
+<meta name="description" content="Verge, a full-loot PvPvE war game Caleb Zinabu is building in Godot 4, plus Neon Trench and Power Trip, two browser games built with Three.js.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -15,7 +15,7 @@
    Deliberately single dark theme with every color set explicitly. */
 :root{
   --ground:#0b0d12; --ground-2:#12151d; --rule:#262b38; --text:#e9ecf2; --soft:#a3aab8; --faint:#6b7282;
-  --nt:#5fd3dd; --pt:#e2a94a;
+  --vg:#e0703c; --nt:#5fd3dd; --pt:#e2a94a;
   --title:"Michroma", "Arial Black", system-ui, sans-serif;
   --body:"Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -48,6 +48,7 @@ p{margin:0}
 
 /* one game */
 .game{padding-block:0 112px;--accent:var(--text)}
+.game.vg{--accent:var(--vg)}
 .game.nt{--accent:var(--nt)}
 .game.pt{--accent:var(--pt)}
 .key{position:relative;margin:0;border-radius:2px;overflow:hidden;background:var(--ground-2)}
@@ -86,19 +87,27 @@ p{margin:0}
 
 
 /* tabs: one game at a time */
-.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:40px}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:40px}
 .tab{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:16px;align-items:center;padding:12px;background:transparent;border:1px solid var(--rule);border-radius:2px;color:var(--text);text-align:left;cursor:pointer;font:inherit;text-decoration:none}
 .tab img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:2px;opacity:.7}
 .tab b{display:block;font:400 1.05rem/1.2 var(--title);text-transform:uppercase;letter-spacing:.02em}
 .tab span{display:block;margin-top:6px}
 .tab[aria-selected="true"]{border-color:var(--accent);background:var(--ground-2);box-shadow:inset 0 -3px 0 var(--accent)}
 .tab[aria-selected="true"] img{opacity:1}
-.tab.nt{--accent:var(--nt)}.tab.pt{--accent:var(--pt)}
+.tab.vg{--accent:var(--vg)}.tab.nt{--accent:var(--nt)}.tab.pt{--accent:var(--pt)}
 .tab:hover{border-color:var(--soft)}
 .sub-h{font:400 .74rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-bottom:14px}
+/* Verge key art until real screenshots land: a dusk sky over a ridge line, drawn in CSS */
+.art{display:block;width:100%;aspect-ratio:21/9;background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 210 90' preserveAspectRatio='none'%3E%3Cpath d='M0 62 L18 55 L30 58 L46 47 L60 52 L74 44 L82 49 L96 40 L104 30 L110 30 L114 42 L128 50 L146 46 L160 54 L178 50 L194 57 L210 53 L210 90 L0 90Z' fill='%230b0d12'/%3E%3C/svg%3E") bottom/100% 100% no-repeat,
+  radial-gradient(40% 35% at 72% 58%,rgba(255,150,80,.6),transparent 70%),
+  linear-gradient(180deg,#121722 0%,#2b2530 38%,#7a432c 58%,#c4683a 66%,#2a1d1a 100%)}
+.tab .art{aspect-ratio:16/9;border-radius:2px;opacity:.7}
+.tab[aria-selected="true"] .art{opacity:1}
 .key .over .right{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .game[hidden]{display:none}
-@media (max-width:560px){.tab{grid-template-columns:minmax(0,1fr)}.tab img{display:none}.key .over .meta{display:none}.key h2{font-size:1.7rem}.key img{aspect-ratio:1/1}}
+@media (max-width:860px){.tabs{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.tab{grid-template-columns:minmax(0,1fr)}.tab img,.tab .art{display:none}.key .over .meta{display:none}.key h2{font-size:1.7rem}.key img{aspect-ratio:1/1}}
 
 /* closing */
 .close{border-top:1px solid var(--rule);padding-block:56px 72px}
@@ -133,17 +142,54 @@ p{margin:0}
   <section class="wrap intro">
     <h1>The Hangar</h1>
     <div>
-      <p>Sci-fi is my favorite genre, so after work I build games for the browser. Neither game uses asset files: every ship, character, sound and song is generated in code with Three.js.</p>
-      <p class="meta">2 games · Free to play · Desktop browser, nothing to install</p>
+      <p>Sci-fi is my favorite genre, so after work I build games. My main project is Verge, a full-loot war game in Godot 4 for Windows and Linux. Before it I made two browser games where every ship, character, sound and song is generated in code with Three.js.</p>
+      <p class="meta">3 games · Free to play · Windows, Linux and the browser</p>
     </div>
   </section>
 
   <div class="wrap">
     <div class="tabs" role="tablist" aria-label="Games">
-      <a class="tab nt" role="tab" id="tab-neon-trench" href="#neon-trench" aria-controls="neon-trench" aria-selected="true"><img src="img/nt-planet.jpg" alt=""><div><b>Neon Trench</b><span class="meta">Flight combat · 22 ops</span></div></a>
+      <a class="tab vg" role="tab" id="tab-verge" href="#verge" aria-controls="verge" aria-selected="true"><span class="art" aria-hidden="true"></span><div><b>Verge</b><span class="meta">PvPvE war game · In development</span></div></a>
+      <a class="tab nt" role="tab" id="tab-neon-trench" href="#neon-trench" aria-controls="neon-trench" aria-selected="false"><img src="img/nt-planet.jpg" alt=""><div><b>Neon Trench</b><span class="meta">Flight combat · 22 ops</span></div></a>
       <a class="tab pt" role="tab" id="tab-power-trip" href="#power-trip" aria-controls="power-trip" aria-selected="false"><img src="img/pt-archive.jpg" alt=""><div><b>Power Trip</b><span class="meta">Action · Online co-op</span></div></a>
     </div>
   </div>
+
+  <article class="game vg" id="verge" role="tabpanel" aria-labelledby="tab-verge">
+    <div class="wrap">
+      <figure class="key">
+        <span class="art" role="img" aria-label="Verge title card: a dusk sky over a dark ridge line"></span>
+        <figcaption class="over"><h2 id="vg-h">Verge</h2><div class="right"><span class="meta">PvPvE war game · Windows and Linux · In development</span><a class="play" href="https://github.com/czinabu/verge/releases/tag/latest"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1v7M2.5 5 6 8.5 9.5 5M1.5 11h9" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>Download</a></div></figcaption>
+      </figure>
+      <div class="sheet">
+        <div class="pitch">
+          <p class="sub-h">About the game</p>
+          <p class="lead">A full-loot war game across hand-built worlds that never stop fighting. Drop in with gear you are willing to lose, loot as long as you dare, and bank what you find. Die and everything you carried stays behind.</p>
+          <ul class="feats">
+            <li>Six fighting worlds, from the open battlefield of Ashfront, where two bot armies fight over landmarks, to co-op valleys, a desert you salvage by vehicle and a sky fight over lava</li>
+            <li>Jetpacks, thruster boots and glide wings, plus a motorbike, hoverbike, rover, mech and jet you summon from your watch</li>
+            <li>Guns and a directional melee system with blocks, parries and a special move for each blade</li>
+            <li>Your home base is the menu, and online a shared plaza leads to the raid worlds, shops, a clan hall and an arena</li>
+            <li>A dedicated server decides every hit, death and pickup, and owns your stash</li>
+          </ul>
+        </div>
+        <div>
+          <p class="sub-h">Specs</p>
+          <dl class="specs">
+            <div><dt>Genre</dt><dd>Full-loot PvPvE shooter</dd></div>
+            <div><dt>Worlds</dt><dd>6, plus a shared plaza</dd></div>
+            <div><dt>Multiplayer</dt><dd>Dedicated server (early test)</dd></div>
+            <div><dt>Platforms</dt><dd>Windows, Linux</dd></div>
+            <div><dt>Built with</dt><dd>Godot 4, GDScript</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="alt" href="https://github.com/czinabu/verge">Project on GitHub</a>
+          </div>
+          <p class="note">In active development. The Windows installer keeps itself up to date.</p>
+        </div>
+      </div>
+    </div>
+  </article>
 
   <article class="game nt" id="neon-trench" role="tabpanel" aria-labelledby="tab-neon-trench">
     <div class="wrap">
@@ -240,12 +286,12 @@ p{margin:0}
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tab')),panels=tabs.map(function(t){return document.getElementById(t.getAttribute('aria-controls'));});
   function show(id,focus){var hit=false;tabs.forEach(function(t,i){var on=t.getAttribute('aria-controls')===id;if(on)hit=true;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;panels[i].hidden=!on;});
-    if(!hit)show('neon-trench');}
+    if(!hit)show('verge');}
   tabs.forEach(function(t,i){
     t.addEventListener('click',function(e){e.preventDefault();var id=t.getAttribute('aria-controls');show(id);try{history.replaceState(null,'','#'+id);}catch(_){location.hash=id;}});
     t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();n.click();}});
   });
-  show((location.hash||'').slice(1)||'neon-trench');
+  show((location.hash||'').slice(1)||'verge');
   addEventListener('hashchange',function(){show(location.hash.slice(1));});
 })();
 </script>
