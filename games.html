@@ -142,7 +142,7 @@ p{margin:0}
   <section class="wrap intro">
     <h1>The Hangar</h1>
     <div>
-      <p>Sci-fi is my favorite genre, so after work I build games. My main project is Verge, a full-loot war game in Godot 4 for Windows and Linux. Before it I made two browser games where every ship, character, sound and song is generated in code with Three.js.</p>
+      <p>Sci-fi is my favorite genre, so after work I build games. My main project is Verge, a full-loot war game in Godot 4 for Windows and Linux. I also build two browser games with Three.js, where every ship, character and sound is generated in code. Both are playable online and as Windows apps.</p>
       <p class="meta">3 games · Free to play · Windows, Linux and the browser</p>
     </div>
   </section>
@@ -150,8 +150,8 @@ p{margin:0}
   <div class="wrap">
     <div class="tabs" role="tablist" aria-label="Games">
       <a class="tab vg" role="tab" id="tab-verge" href="#verge" aria-controls="verge" aria-selected="true"><span class="art" aria-hidden="true"></span><div><b>Verge</b><span class="meta">PvPvE war game · In development</span></div></a>
-      <a class="tab nt" role="tab" id="tab-neon-trench" href="#neon-trench" aria-controls="neon-trench" aria-selected="false"><img src="img/nt-planet.jpg" alt=""><div><b>Neon Trench</b><span class="meta">Flight combat · 22 ops</span></div></a>
-      <a class="tab pt" role="tab" id="tab-power-trip" href="#power-trip" aria-controls="power-trip" aria-selected="false"><img src="img/pt-archive.jpg" alt=""><div><b>Power Trip</b><span class="meta">Action · Online co-op</span></div></a>
+      <a class="tab nt" role="tab" id="tab-neon-trench" href="#neon-trench" aria-controls="neon-trench" aria-selected="false"><img src="img/nt-fleet.jpg" alt=""><div><b>Neon Trench</b><span class="meta">Flight combat · Co-op</span></div></a>
+      <a class="tab pt" role="tab" id="tab-power-trip" href="#power-trip" aria-controls="power-trip" aria-selected="false"><img src="img/pt-hall.jpg" alt=""><div><b>Power Trip</b><span class="meta">Action · 3 heroes · Co-op</span></div></a>
     </div>
   </div>
 
@@ -194,7 +194,7 @@ p{margin:0}
   <article class="game nt" id="neon-trench" role="tabpanel" aria-labelledby="tab-neon-trench">
     <div class="wrap">
       <figure class="key">
-        <img src="img/nt-planet.jpg" alt="The cockpit view in deep space, with a ringed planet, an asteroid field and the ship's instrument panels">
+        <img src="img/nt-fleet.jpg" alt="A fleet battle in an asteroid field: the player's fighters and the carrier's destroyers against two enemy capital ships">
         <figcaption class="over"><h2 id="nt-h">Neon Trench</h2><div class="right"><span class="meta">Flight combat · Free in your browser</span><a class="play" href="https://neon-trench.vercel.app/"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Play now</a></div></figcaption>
       </figure>
       <div class="sheet">
@@ -202,10 +202,11 @@ p{margin:0}
           <p class="sub-h">About the game</p>
           <p class="lead">A cyberpunk flight game. You fly for the carrier Halcyon against the Helios-Kiru syndicate, from trench strikes and dogfights to fleet battles you command from the bridge.</p>
           <ul class="feats">
-            <li>A 22-operation story campaign with briefings and bonus objectives</li>
-            <li>Fleet battles where you launch wings and focus fire from the carrier's bridge</li>
-            <li>Four ships to unlock, plus an upgrade workshop paid for with mission credits</li>
-            <li>Flight school, a skirmish builder and free play</li>
+            <li>A 22-operation campaign in five acts, with briefings, bonus objectives and a rank for every op</li>
+            <li>Walk the carrier Halcyon's deck between sorties, and command its fleet from the bridge mid-battle</li>
+            <li>Online co-op for up to four pilots, with the carrier's deck as the lobby</li>
+            <li>Four ships with their own cockpits, paint schemes and one upgrade shop for your ship and the fleet</li>
+            <li>Survival, shareable contract missions, a skirmish builder and flight school</li>
           </ul>
         </div>
         <div>
@@ -214,20 +215,23 @@ p{margin:0}
             <div><dt>Genre</dt><dd>Flight combat</dd></div>
             <div><dt>Campaign</dt><dd>22 operations</dd></div>
             <div><dt>Ships</dt><dd>4</dd></div>
-            <div><dt>Controls</dt><dd>Mouse and keyboard</dd></div>
+            <div><dt>Multiplayer</dt><dd>Online co-op, up to 4</dd></div>
+            <div><dt>Controls</dt><dd>Mouse and keyboard, gamepad, touch</dd></div>
+            <div><dt>Platforms</dt><dd>Browser, Windows</dd></div>
             <div><dt>Built with</dt><dd>JavaScript, Three.js</dd></div>
           </dl>
           <div class="actions">
+            <a class="alt" href="https://github.com/czinabu/neon-trench/releases/latest">Windows app</a>
             <a class="alt" href="https://github.com/czinabu/neon-trench">Source code</a>
           </div>
-          <p class="note">Best in Chrome or Edge on a desktop.</p>
+          <p class="note">Runs in any modern browser, with touch controls on phones and tablets.</p>
         </div>
       </div>
       <p class="sub-h" style="margin-top:48px;margin-bottom:0">Screenshots</p>
       <div class="stills" style="margin-top:14px">
-        <figure><img src="img/nt-trench.jpg" alt="A fighter diving down a glowing trench" loading="lazy"><figcaption>Trench run</figcaption></figure>
-        <figure><img src="img/nt-strike.jpg" alt="A mission intro over a city of dark towers" loading="lazy"><figcaption>Mission intro over the Kiru core</figcaption></figure>
-        <figure><img src="img/nt-title.jpg" alt="The title screen with a planet, two ships and the campaign menu" loading="lazy"><figcaption>Title screen</figcaption></figure>
+        <figure><img src="img/nt-trench.jpg" alt="The cockpit view of a trench run, with glowing walls and the instrument panel" loading="lazy"><figcaption>Trench run, from the cockpit</figcaption></figure>
+        <figure><img src="img/nt-deck.jpg" alt="A pilot walking the carrier's bridge toward a holographic table" loading="lazy"><figcaption>The carrier's deck, the campaign hub</figcaption></figure>
+        <figure><img src="img/nt-hangar.jpg" alt="The hangar screen with a fighter on a lit pad and its stats" loading="lazy"><figcaption>The hangar: ships, upgrades and paint</figcaption></figure>
       </div>
     </div>
   </article>
@@ -235,26 +239,27 @@ p{margin:0}
   <article class="game pt" id="power-trip" role="tabpanel" aria-labelledby="tab-power-trip">
     <div class="wrap">
       <figure class="key">
-        <img src="img/pt-archive.jpg" alt="Third-person view of the hero holding a glowing blade in a golden archive hall, with enemies ahead" loading="lazy">
+        <img src="img/pt-hall.jpg" alt="A hero walks into a bright temple hall, one of the home bases that comes back to life as you play" loading="lazy">
         <figcaption class="over"><h2 id="pt-h">Power Trip</h2><div class="right"><span class="meta">Action · Co-op · Free in your browser</span><a class="play" href="https://power-trip.vercel.app"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Play now</a></div></figcaption>
       </figure>
       <div class="sheet">
         <div class="pitch">
           <p class="sub-h">About the game</p>
-          <p class="lead">A third-person action game with two heroes: a blade duelist with fighting stances and powers, and an armored gunner with a jetpack. Play the story alone or with a friend.</p>
+          <p class="lead">A third-person action game with three heroes: a blade duelist with fighting forms and powers, an armored gunner with a jetpack, and a trooper who commands a squad. Each has a story of their own, and up to four friends can team up online.</p>
           <ul class="feats">
-            <li>A story campaign with chapters, cutscenes and a squad that takes your orders</li>
-            <li>Online co-op with a room code, across the website and the desktop app</li>
-            <li>Survival waves, a sandbox and training grounds across more than 20 maps</li>
-            <li>An adaptive orchestral score with a theme for each hero</li>
+            <li>Three 13-chapter campaigns with cutscenes and choices, plus a shared fourth act for one to four players</li>
+            <li>Online co-op for up to four with a room code: the story, missions, raid bosses and 1v1 duels, across the website and the desktop app</li>
+            <li>A home base for each hero that comes back to life as you play, a ship with a galaxy map, and two open zones to roam</li>
+            <li>Ranks, upgrade trees and gear that carry across every mode, plus New Game+, survival waves and a sandbox</li>
           </ul>
         </div>
         <div>
           <p class="sub-h">Specs</p>
           <dl class="specs">
             <div><dt>Genre</dt><dd>Third-person action</dd></div>
-            <div><dt>Heroes</dt><dd>2</dd></div>
-            <div><dt>Multiplayer</dt><dd>Online co-op</dd></div>
+            <div><dt>Heroes</dt><dd>3, each with a campaign</dd></div>
+            <div><dt>Multiplayer</dt><dd>Online co-op, up to 4</dd></div>
+            <div><dt>Controls</dt><dd>Mouse and keyboard, controller</dd></div>
             <div><dt>Platforms</dt><dd>Browser, Windows</dd></div>
             <div><dt>Built with</dt><dd>JavaScript, Three.js</dd></div>
           </dl>
@@ -267,9 +272,9 @@ p{margin:0}
       </div>
       <p class="sub-h" style="margin-top:48px;margin-bottom:0">Screenshots</p>
       <div class="stills" style="margin-top:14px">
-        <figure><img src="img/pt-outpost.jpg" alt="A desert town at dusk" loading="lazy"><figcaption>Desert outpost</figcaption></figure>
-        <figure><img src="img/pt-jedha.jpg" alt="A purple-lit plaza in a city at night" loading="lazy"><figcaption>Night city</figcaption></figure>
-        <figure><img src="img/pt-kamino.jpg" alt="Platforms in a storm-lashed ocean city" loading="lazy"><figcaption>Storm platforms</figcaption></figure>
+        <figure><img src="img/pt-duel.jpg" alt="A blade duel in a training room with a red-lit floor" loading="lazy"><figcaption>A duel in the training room</figcaption></figure>
+        <figure><img src="img/pt-squad.jpg" alt="The armored gunner and his clan lined up on a night battlefield" loading="lazy"><figcaption>The gunner and his clan</figcaption></figure>
+        <figure><img src="img/pt-raid.jpg" alt="A co-op raid: a hero with a glowing blade faces a boss in a purple-lit arena" loading="lazy"><figcaption>A co-op raid boss</figcaption></figure>
       </div>
     </div>
   </article>
