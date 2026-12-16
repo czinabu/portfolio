@@ -15,6 +15,7 @@ My main project right now is **[Verge](https://github.com/czinabu/verge)**, a fu
 
 - **[Rolevisor](https://github.com/czinabu/rolevisor)** — tailors a resume and cover letter to a job posting, scores keywords before and after, and searches live openings. [Try it](https://rolevisor.vercel.app).
 - **[Inroad](https://github.com/czinabu/inroad-outreach)** — outreach drafts, follow-ups and a live-call objection handler for sales reps. [Try it](https://inroad-outreach.vercel.app/).
+- **D.E.N.N.I.S.** — a local-first personal AI assistant for Windows with model routing, notes and memory, on-device voice and a phone companion (source private for now).
 - **[Doc generator](https://github.com/czinabu/code-documentation-generator)** and **[refactor dashboard](https://github.com/czinabu/local-refactor-dashboard)** — local AI tools for Python code that run on your own machine.
 
 ## Running the site
