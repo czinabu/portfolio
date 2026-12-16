@@ -9,7 +9,7 @@ My main project right now is **[Verge](https://github.com/czinabu/verge)**, a fu
 ## Other games
 
 - **[Power Trip](https://github.com/czinabu/power-trip)** — third-person action with three heroes, each with a campaign, and online co-op for up to four. [Play in the browser](https://power-trip.vercel.app).
-- **Neon Trench** — a neon flight game with trench runs, dogfights and fleet battles across a 22-op campaign. [Play the free demo](https://neon-trench.vercel.app/) in the browser, or get the full game on [itch.io](https://dololegacy.itch.io/neon-trench).
+- **Neon Trench** — a neon flight game with trench runs, dogfights and fleet battles across a 22-op campaign. [Play the free demo](https://neon-trench.vercel.app/) in the browser, or get the full game for $5 on [itch.io](https://dololegacy.itch.io/neon-trench).
 
 ## Tools
 
