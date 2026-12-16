@@ -6,7 +6,16 @@ Portfolio site, live at https://calebzinabu.vercel.app/ — Home (services for l
 
 My main project right now is **[Verge](https://github.com/czinabu/verge)**, a full-loot PvPvE war game I'm building in Godot 4 for Windows and Linux. Drop into hand-built worlds that never stop fighting, loot what you can, and bank it before you die. It has six worlds, jetpacks and summonable vehicles, directional melee, and an early dedicated server. [Download the latest build](https://github.com/czinabu/verge/releases/tag/latest).
 
-The Games page leads with Verge, followed by two browser games with online co-op, [Neon Trench](https://github.com/czinabu/neon-trench) and [Power Trip](https://github.com/czinabu/power-trip).
+## Other games
+
+- **[Power Trip](https://github.com/czinabu/power-trip)** — third-person action with three heroes, each with a campaign, and online co-op for up to four. [Play in the browser](https://power-trip.vercel.app).
+- **Neon Trench** — a neon flight game with trench runs, dogfights and fleet battles across a 22-op campaign. [Play the free demo](https://neon-trench.vercel.app/) in the browser, or get the full game on [itch.io](https://dololegacy.itch.io/neon-trench).
+
+## Tools
+
+- **[Rolevisor](https://github.com/czinabu/rolevisor)** — tailors a resume and cover letter to a job posting, scores keywords before and after, and searches live openings. [Try it](https://rolevisor.vercel.app).
+- **[Inroad](https://github.com/czinabu/inroad-outreach)** — outreach drafts, follow-ups and a live-call objection handler for sales reps. [Try it](https://inroad-outreach.vercel.app/).
+- **[Doc generator](https://github.com/czinabu/code-documentation-generator)** and **[refactor dashboard](https://github.com/czinabu/local-refactor-dashboard)** — local AI tools for Python code that run on your own machine.
 
 ## Running the site
 
