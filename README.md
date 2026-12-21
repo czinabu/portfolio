@@ -1,6 +1,6 @@
 # Caleb Zinabu — portfolio
 
-Portfolio site, live at https://calebzinabu.vercel.app/ — Home (services for local businesses), Work (tools and background) and Games.
+Portfolio site, live at https://calebzinabu.vercel.app/ — Home (what I'm building), Work (tools and background) and Games.
 
 ## Featured: Verge
 
