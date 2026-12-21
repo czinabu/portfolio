@@ -125,3 +125,9 @@ footer.base .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:
 }
 .dennis.span4 p{max-width:48rem}
 .dennis.span4::after{content:"";position:absolute;right:-60px;top:-60px;width:340px;height:340px;border-radius:50%;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 0 40px rgba(255,255,255,.03),0 0 0 80px rgba(255,255,255,.025)}
+/* D.E.N.N.I.S. card with screenshot */
+.dennis.span4:has(.shot){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 32px;align-items:center}
+.dennis.span4:has(.shot) .tag{grid-column:1/-1}
+.dennis .shot{width:100%;border-radius:16px;border:1px solid rgba(255,255,255,.14);display:block;position:relative;z-index:1;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+@media (max-width:900px){.dennis.span4:has(.shot){grid-template-columns:minmax(0,1fr)}}
+.dennis.span4:has(.shot) .tag{justify-self:start}
