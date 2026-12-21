@@ -4,104 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Caleb Zinabu</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Caleb Zinabu, Wichita, KS. AI tools, browser games and Verge, a war game in Godot 4.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="strip">
+<header class="top">
   <div class="wrap">
-    <a href="index.html" class="label">Caleb Zinabu · Wichita, KS</a>
-    <nav class="label" aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="work.html">Work</a><a href="games.html">Games</a><a href="index.html#contact">Contact</a></nav>
+    <a class="name" href="index.html">Caleb Zinabu</a>
+    <nav aria-label="Pages"><a href="work.html">Work</a><a href="games.html">Games</a><a href="index.html#contact">Contact</a></nav>
   </div>
-</div>
-<div class="ticker" aria-hidden="true">
-  <div class="track">
-    <span>Verge: a full-loot war game in Godot 4</span><span>Neon Trench demo plays in the browser</span><span>Power Trip: online co-op for four</span><span>Rolevisor and Inroad are live</span><span>Local AI tools that keep code on your machine</span><span>Built with Claude, Three.js and Godot</span><span>Wichita, KS</span>
-    <span aria-hidden="true">Verge: a full-loot war game in Godot 4</span><span aria-hidden="true">Neon Trench demo plays in the browser</span><span aria-hidden="true">Power Trip: online co-op for four</span><span aria-hidden="true">Rolevisor and Inroad are live</span><span aria-hidden="true">Local AI tools that keep code on your machine</span><span aria-hidden="true">Built with Claude, Three.js and Godot</span><span aria-hidden="true">Wichita, KS</span>
-  </div>
-</div>
+</header>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap grid">
-      <div>
-        <h1><span class="sm">I'm Caleb. I build</span><span class="over" data-t="tools">tools</span><br><span class="blue">&amp; games.</span></h1>
-        <p class="lede">AI tools for problems I run into at work, browser games with online co-op, and <b>Verge</b>, a full-loot war game I'm making in Godot 4. Everything here is something I built myself, and most of it you can try right now.</p>
-        <div class="cta">
-          <a class="btn pink" href="work.html">See the tools</a>
-          <a class="btn" href="games.html">Play the games</a>
-        </div>
-      </div>
-      <div class="reels" aria-label="Three of my projects">
-        <a class="reel r1" href="games.html#verge"><span class="tag">Godot 4</span><div class="views">Verge</div><p class="cap">War game, in progress</p></a>
-        <a class="reel r2 shot" href="games.html#neon-trench"><img src="img/nt-trench.jpg" alt=""><span class="tag">Three.js</span><div class="views">Neon Trench</div><p class="cap">Free demo in the browser</p></a>
-        <a class="reel r3 shot" href="games.html#power-trip"><img src="img/pt-raid.jpg" alt=""><span class="tag">Co-op</span><div class="views">Power Trip</div><p class="cap">Online co-op for up to four</p></a>
-        <div class="sticker"><div>2 games<small>playable in<br>your browser</small></div></div>
+<main>
+  <section class="wrap intro">
+    <p class="eyebrow">Wichita, KS</p>
+    <h1>I build AI tools and games.</h1>
+    <p class="lede">I'm Caleb. I make AI tools for problems I run into at work, browser games with online co-op, and Verge, a full-loot war game in Godot 4. Most of it is live and open source.</p>
+    <div class="cta">
+      <a class="btn primary" href="work.html">View projects</a>
+      <a class="btn" href="https://github.com/czinabu">GitHub</a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head"><h2>Games</h2><a href="games.html">All games</a></div>
+      <div class="feature">
+        <a class="card" href="games.html#verge"><span class="thumb vg" role="img" aria-label="Verge title card: a dusk sky"></span><h3>Verge</h3><p>A full-loot PvPvE war game for Windows and Linux with six worlds, vehicles and a dedicated server.</p><p class="eyebrow">Godot 4 · In development</p></a>
+        <a class="card" href="games.html#neon-trench"><img class="thumb" src="img/nt-trench.jpg" alt="Neon Trench: a trench run from the cockpit" loading="lazy"><h3>Neon Trench</h3><p>Flight combat with trench runs, dogfights and fleet battles across a 22-op campaign.</p><p class="eyebrow">Three.js · Free demo</p></a>
+        <a class="card" href="games.html#power-trip"><img class="thumb" src="img/pt-raid.jpg" alt="Power Trip: a co-op raid against a boss" loading="lazy"><h3>Power Trip</h3><p>Third-person action with three heroes and online co-op for up to four players.</p><p class="eyebrow">Three.js · Playable</p></a>
       </div>
     </div>
   </section>
 
-
-  <section class="sec" id="projects" style="padding-top:24px">
+  <section class="sec">
     <div class="wrap">
-      <div class="sec-head"><h2>What I'm building</h2><p class="label">Projects · Code on GitHub</p></div>
-      <div class="board">
-        <div class="title"><h3>On the bench</h3><p class="label">Updated December 2026</p></div>
-        <div class="item special">
-          <div><span class="chef">Main project</span><h4>Verge</h4></div>
-          <span class="price">In progress</span>
-          <p>A full-loot PvPvE war game for Windows and Linux. Six hand-built worlds, jetpacks and summonable vehicles, directional melee and an early dedicated server. <a href="games.html#verge">More on Verge</a></p>
-        </div>
-        <div class="item">
-          <h4>Rolevisor</h4><span class="price free">Live</span>
-          <p>Rewrites a resume for a specific job posting, scores keywords before and after, and searches live openings. Next.js, TypeScript and the Claude API. <a href="https://rolevisor.vercel.app">Try it</a></p>
-        </div>
-        <div class="item">
-          <h4>Inroad</h4><span class="price free">Live</span>
-          <p>Drafts sales outreach, tracks follow-ups and has a live-call objection handler that works offline. <a href="https://inroad-outreach.vercel.app/">Try it</a></p>
-        </div>
-        <div class="item">
-          <h4>Neon Trench</h4><span class="price free">Demo live</span>
-          <p>A neon flight game with trench runs, dogfights and fleet battles across a 22-op campaign, built with Three.js. <a href="games.html#neon-trench">See it</a></p>
-        </div>
-        <div class="item">
-          <h4>Power Trip</h4><span class="price free">Live</span>
-          <p>Third-person action with three heroes and online co-op for up to four players. <a href="games.html#power-trip">See it</a></p>
-        </div>
-        <div class="item">
-          <h4>Local code tools</h4><span class="price">Open source</span>
-          <p>A documentation generator and a refactor dashboard for Python that run on a local model, so the code never leaves your machine. <a href="work.html#work">Details</a></p>
-        </div>
-      </div>
+      <div class="sec-head"><h2>Tools</h2><a href="work.html">Details</a></div>
+      <ul class="list">
+        <li><h3>Rolevisor</h3><p>Rewrites a resume for a specific job posting, scores keywords before and after, and searches live openings.</p><span class="links"><a href="https://rolevisor.vercel.app">Live</a><a href="https://github.com/czinabu/rolevisor">Code</a></span><span class="stack">Next.js · TypeScript · Claude API · Ollama</span></li>
+        <li><h3>Inroad</h3><p>Drafts sales outreach, tracks follow-ups, and handles objections on live calls, even offline.</p><span class="links"><a href="https://inroad-outreach.vercel.app/">Live</a><a href="https://github.com/czinabu/inroad-outreach">Code</a></span><span class="stack">JavaScript · Node.js · Claude API · Ollama</span></li>
+        <li><h3>Doc generator</h3><p>Writes documentation for Python code using a model on your own machine.</p><span class="links"><a href="https://github.com/czinabu/code-documentation-generator">Code</a></span><span class="stack">Python · FastAPI · Ollama</span></li>
+        <li><h3>Refactor dashboard</h3><p>Suggests cleaner versions of Python code, locally, so the code never leaves your machine.</p><span class="links"><a href="https://github.com/czinabu/local-refactor-dashboard">Code</a></span><span class="stack">Python · FastAPI · Ollama</span></li>
+      </ul>
     </div>
   </section>
 
-  <section class="flyer-sec" id="contact">
+  <section class="contact" id="contact">
     <div class="wrap">
-      <div class="flyer">
-        <p class="label">Say hi</p>
-        <h2 style="margin-top:12px">Get in touch.</h2>
-        <p>Questions about a project, feedback on a game, or an idea you want to build? Send me a note.</p>
-        <div class="row">
-          <button class="btn" type="button" data-copy>czinabu@gmail.com</button>
-          <a class="btn" href="https://github.com/czinabu">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/calebzinabu/">LinkedIn</a>
-          <span id="copied" aria-live="polite"></span>
-        </div>
-      </div>
-      <div class="tabs" aria-label="Tear-off tabs: tap one to copy my email">
-        <button class="tab" type="button" data-copy><span><b>Caleb</b>czinabu@gmail.com</span></button>
-        <button class="tab" type="button" data-copy><span><b>Caleb</b>czinabu@gmail.com</span></button>
-        <button class="tab" type="button" data-copy><span><b>Caleb</b>czinabu@gmail.com</span></button>
-        <button class="tab" type="button" data-copy><span><b>Caleb</b>czinabu@gmail.com</span></button>
-        <button class="tab" type="button" data-copy><span><b>Caleb</b>czinabu@gmail.com</span></button>
-        <button class="tab" type="button" data-copy><span><b>Caleb</b>czinabu@gmail.com</span></button>
-        <button class="tab" type="button" data-copy><span><b>Caleb</b>czinabu@gmail.com</span></button>
-        <button class="tab" type="button" data-copy><span><b>Caleb</b>czinabu@gmail.com</span></button>
+      <h2>Get in touch</h2>
+      <p>Questions about a project, feedback on a game, or an idea you want to build? Send me a note.</p>
+      <div class="cta">
+        <button class="btn primary" type="button" data-copy>czinabu@gmail.com</button>
+        <a class="btn" href="https://www.linkedin.com/in/calebzinabu/">LinkedIn</a>
+        <a class="btn" href="https://github.com/czinabu">GitHub</a>
+        <span id="copied" aria-live="polite"></span>
       </div>
     </div>
   </section>
@@ -119,7 +78,6 @@
       function done(){out.textContent='Email copied';}
       function fail(){out.textContent='Email: '+email;}
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(email).then(done,fail);}else{fail();}
-      if(b.classList.contains('tab')){b.style.visibility='hidden';}
     });
   });
 })();

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Caleb Zinabu · The Hangar</title>
+<title>Caleb Zinabu · Games</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Verge, a full-loot PvPvE war game Caleb Zinabu is building in Godot 4, plus Neon Trench and Power Trip, two browser games built with Three.js.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Games page as a game press kit. The screenshots carry the color; the page stays quiet around them.
    One wide "credits" face for titles only, hairline rules instead of boxes, one accent per game taken from its own art.
@@ -16,8 +16,8 @@
 :root{
   --ground:#0b0d12; --ground-2:#12151d; --rule:#262b38; --text:#e9ecf2; --soft:#a3aab8; --faint:#6b7282;
   --vg:#e0703c; --nt:#5fd3dd; --pt:#e2a94a;
-  --title:"Michroma", "Arial Black", system-ui, sans-serif;
-  --body:"Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --title:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --body:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
   color-scheme:dark;
 }
@@ -26,7 +26,7 @@ html{background:var(--ground)}
 body{margin:0;background:var(--ground);color:var(--text);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit}
 a:focus-visible{outline:2px solid var(--text);outline-offset:4px}
-.wrap{max-width:76rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:68rem;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 p{margin:0}
 .meta{font:400 .74rem/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
@@ -35,14 +35,14 @@ p{margin:0}
 .top{border-bottom:1px solid var(--rule)}
 .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:16px;flex-wrap:wrap}
 .top a{text-decoration:none}
-.name{font:500 .95rem/1 var(--body)}
-.top nav{display:flex;gap:24px;font:400 .78rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.name{font:600 1rem/1 var(--body);letter-spacing:-.01em}
+.top nav{display:flex;gap:28px;font:400 .92rem/1 var(--body);color:var(--soft)}
 .top nav a:hover,.top nav a[aria-current="page"]{color:var(--text)}
-.top nav a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px}
+.top nav a[aria-current="page"]{font-weight:500}
 
 /* intro */
 .intro{padding-block:88px 72px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:48px;align-items:end}
-.intro h1{font:400 clamp(2.6rem,7.5vw,5.6rem)/1.02 var(--title);letter-spacing:.02em;text-transform:uppercase}
+.intro h1{font:600 clamp(2.3rem,5.2vw,3.6rem)/1.1 var(--title);letter-spacing:-.02em}
 .intro p{color:var(--soft)}
 .intro .meta{margin-top:20px}
 
@@ -55,7 +55,7 @@ p{margin:0}
 .key img{display:block;width:100%;aspect-ratio:21/9;object-fit:cover}
 .key::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(11,13,18,.92) 100%)}
 .key .over{position:absolute;left:clamp(16px,3vw,40px);right:clamp(16px,3vw,40px);bottom:clamp(16px,3vw,36px);z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
-.key h2{font:400 clamp(2rem,5.6vw,4.4rem)/1 var(--title);letter-spacing:.02em;text-transform:uppercase}
+.key h2{font:600 clamp(1.8rem,4.4vw,3.2rem)/1.05 var(--title);letter-spacing:-.02em}
 .key .meta{color:rgba(233,236,242,.75)}
 .key .idx{color:var(--accent)}
 
@@ -90,7 +90,7 @@ p{margin:0}
 .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:40px}
 .tab{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:16px;align-items:center;padding:12px;background:transparent;border:1px solid var(--rule);border-radius:2px;color:var(--text);text-align:left;cursor:pointer;font:inherit;text-decoration:none}
 .tab img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:2px;opacity:.7}
-.tab b{display:block;font:400 1.05rem/1.2 var(--title);text-transform:uppercase;letter-spacing:.02em}
+.tab b{display:block;font:600 1.05rem/1.2 var(--title);letter-spacing:-.01em}
 .tab span{display:block;margin-top:6px}
 .tab[aria-selected="true"]{border-color:var(--accent);background:var(--ground-2);box-shadow:inset 0 -3px 0 var(--accent)}
 .tab[aria-selected="true"] img{opacity:1}
@@ -134,13 +134,13 @@ p{margin:0}
 <header class="top">
   <div class="wrap">
     <a class="name" href="index.html">Caleb Zinabu</a>
-    <nav aria-label="Pages"><a href="index.html">Home</a><a href="work.html">Work</a><a href="games.html" aria-current="page">Games</a><a href="index.html#contact">Contact</a></nav>
+    <nav aria-label="Pages"><a href="work.html">Work</a><a href="games.html" aria-current="page">Games</a><a href="index.html#contact">Contact</a></nav>
   </div>
 </header>
 
 <main>
   <section class="wrap intro">
-    <h1>The Hangar</h1>
+    <h1>Games</h1>
     <div>
       <p>Sci-fi is my favorite genre, so after work I build games. My main project is Verge, a full-loot war game in Godot 4 for Windows and Linux. I also build two browser games with Three.js, where every ship, character and sound is generated in code. Both are playable online and as Windows apps.</p>
       <p class="meta">3 games · Windows, Linux and the browser</p>

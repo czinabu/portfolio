@@ -4,90 +4,87 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Caleb Zinabu · Work</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="The AI tools Caleb Zinabu has built, and his background in sales, support and social media.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="strip">
+<header class="top">
   <div class="wrap">
-    <a href="index.html" class="label">Caleb Zinabu · Wichita, KS</a>
-    <nav class="label" aria-label="Pages"><a href="index.html">Home</a><a href="work.html" aria-current="page">Work</a><a href="games.html">Games</a><a href="index.html#contact">Contact</a></nav>
+    <a class="name" href="index.html">Caleb Zinabu</a>
+    <nav aria-label="Pages"><a href="work.html" aria-current="page">Work</a><a href="games.html">Games</a><a href="index.html#contact">Contact</a></nav>
   </div>
-</div>
+</header>
 
-<main id="top">
-  <section class="pagehead">
-    <div class="wrap">
-      <p class="label">Portfolio</p>
-      <h1 style="margin-top:12px">The work</h1>
-      <p>I'm a sales development rep with a computer science background. I build AI tools for the problems I hit at work. Each one runs with Claude, or with a free model on your own computer so your data stays private.</p>
-      <div class="cta"><a class="btn" href="#work">Tools I've built</a><a class="btn" href="#career">My background</a></div>
-    </div>
+<main>
+  <section class="wrap intro">
+    <p class="eyebrow">Work</p>
+    <h1>Tools and background</h1>
+    <p class="lede">I'm a sales development rep with a computer science background. I build AI tools for the problems I hit at work. Each one runs with Claude, or with a free model on your own computer so your data stays private.</p>
   </section>
-  <section class="sec" id="work" style="padding-top:32px">
+
+  <section class="sec" id="work">
     <div class="wrap">
-      <div class="pins">
-        <article class="card">
-          <span class="kind k-job">Job search</span>
+      <div class="sec-head"><h2>Tools</h2></div>
+      <div class="projects">
+        <article class="project">
+          <p class="eyebrow">Job search</p>
           <h3>Rolevisor</h3>
           <p>Reads your resume and a job posting, then rewrites the resume for that job and writes a cover letter. You get a keyword score before and after, the skills you have and are missing, and a list of what changed and why.</p>
           <p>Its job search pulls live openings from company job boards and remote job feeds, filtered by your titles and location, and sends any one to the tailor in a click. The keyword score, resume checks and application log work free, with no AI model.</p>
           <p class="stack">Next.js · TypeScript · Claude API · Ollama / LM Studio</p>
-          <div class="acts"><a class="play" href="https://rolevisor.vercel.app">Try it live</a><a href="https://github.com/czinabu/rolevisor">Code</a></div>
+          <div class="links"><a href="https://rolevisor.vercel.app">Try it live</a><a href="https://github.com/czinabu/rolevisor">Code</a></div>
         </article>
-        <article class="card">
-          <span class="kind k-sales">Sales</span>
+        <article class="project">
+          <p class="eyebrow">Sales</p>
           <h3>Inroad</h3>
           <p>Drafts first-touch outreach for one prospect: a LinkedIn note, a cold email and a phone opener, tuned to their industry. It tracks every follow-up and shows who's due today.</p>
           <p>It also has a live-call objection handler: type a word the prospect said, like "price" or "busy", and the rebuttal and close appear instantly, even offline. It logs which lines win.</p>
           <p class="stack">JavaScript · Node.js · Claude API · Ollama / LM Studio</p>
-          <div class="acts"><a class="play" href="https://inroad-outreach.vercel.app/">Try it live</a><a href="https://github.com/czinabu/inroad-outreach">Code</a></div>
+          <div class="links"><a href="https://inroad-outreach.vercel.app/">Try it live</a><a href="https://github.com/czinabu/inroad-outreach">Code</a></div>
         </article>
-        <article class="card" style="grid-column:1/-1">
-          <span class="kind k-ai">Local AI</span>
-          <h3>Doc generator + refactor dashboard</h3>
+        <article class="project wide">
+          <p class="eyebrow">Local AI</p>
+          <h3>Doc generator and refactor dashboard</h3>
           <p>Two self-hosted tools that write documentation for Python code and suggest cleaner versions of it, using a model on your own machine so the code never leaves it.</p>
           <p class="stack">Python · FastAPI · Ollama</p>
-          <div class="acts"><a href="https://github.com/czinabu/code-documentation-generator">Doc generator code</a><a href="https://github.com/czinabu/local-refactor-dashboard">Refactor code</a></div>
+          <div class="links"><a href="https://github.com/czinabu/code-documentation-generator">Doc generator code</a><a href="https://github.com/czinabu/local-refactor-dashboard">Refactor dashboard code</a></div>
         </article>
       </div>
     </div>
   </section>
 
-
-  <section class="sec" id="career" style="padding-top:32px">
+  <section class="sec" id="career">
     <div class="wrap">
-      <div class="sec-head"><h2>My background</h2><p class="label">Sales, support and social media</p></div>
-      <div class="kpis">
+      <div class="sec-head"><h2>Experience</h2><a href="https://www.linkedin.com/in/calebzinabu/">LinkedIn</a></div>
+      <div class="stats">
         <div><b>500+</b><span>outbound dials a day in my current SDR role</span></div>
         <div><b>159</b><span>appointments set in my best month</span></div>
         <div><b>20</b><span>closed deals from those appointments</span></div>
         <div><b>50–75</b><span>customer calls a day in banking support</span></div>
       </div>
       <ol class="timeline">
-        <li><p class="when">Jun 2026 – now</p><div><h3>Sunrun · Sales development rep</h3><p>High-volume outbound calling in a predictive dialer, logging every call in Salesforce. Short conversations that uncover objections and book meetings with consultants.</p></div></li>
-        <li><p class="when">Oct 2025 – Nov 2026</p><div><h3>Wichita restaurant · Digital marketing</h3><p>Ran TikTok, Instagram and Facebook. Top 16 videos reached 7.8M+ views.</p></div></li>
-        <li><p class="when">Sep 2024 – Sep 2025</p><div><h3>Fidelity Bank · Senior contact center banker</h3><p>Disputes, fraud flags, account issues and troubleshooting in HorizonXE and TalkDesk. Trained new hires on workflows and compliance.</p></div></li>
-        <li><p class="when">Dec 2023 – Jul 2024</p><div><h3>Lawrence Community Shelter · Direct service associate</h3><p>De-escalation and steady communication in a 24-hour facility.</p></div></li>
-        <li><p class="when">2021 – 2023</p><div><h3>KU Robotics · PR executive and technical assistant</h3><p>Sponsorships, STEM outreach and competition logistics for a collegiate robotics team.</p></div></li>
+        <li><p class="when">Jun 2026 – now</p><div><h3>Sales development rep <span>· Sunrun</span></h3><p>High-volume outbound calling in a predictive dialer, logging every call in Salesforce. Short conversations that uncover objections and book meetings with consultants.</p></div></li>
+        <li><p class="when">Oct 2025 – Nov 2026</p><div><h3>Digital marketing <span>· Wichita restaurant</span></h3><p>Ran TikTok, Instagram and Facebook. Top 16 videos reached 7.8M+ views.</p></div></li>
+        <li><p class="when">Sep 2024 – Sep 2025</p><div><h3>Senior contact center banker <span>· Fidelity Bank</span></h3><p>Disputes, fraud flags, account issues and troubleshooting in HorizonXE and TalkDesk. Trained new hires on workflows and compliance.</p></div></li>
+        <li><p class="when">Dec 2023 – Jul 2024</p><div><h3>Direct service associate <span>· Lawrence Community Shelter</span></h3><p>De-escalation and steady communication in a 24-hour facility.</p></div></li>
+        <li><p class="when">2021 – 2023</p><div><h3>PR executive and technical assistant <span>· KU Robotics</span></h3><p>Sponsorships, STEM outreach and competition logistics for a collegiate robotics team.</p></div></li>
       </ol>
       <div class="skills">
-        <div><p class="label">Sales</p><p>Cold calling · objection handling · pipeline management · Salesforce · Five9 · Gong · HubSpot</p></div>
-        <div><p class="label">Technical</p><p>Python · C++ · JavaScript · TypeScript · Git · Linux · Docker · Ollama · LM Studio · Tailscale · Claude</p></div>
-        <div><p class="label">Education</p><p>Computer science and computer engineering coursework at the University of Kansas and Wichita State</p></div>
+        <div><p class="eyebrow">Technical</p><p>Python · C++ · JavaScript · TypeScript · Git · Linux · Docker · Ollama · LM Studio · Tailscale · Claude</p></div>
+        <div><p class="eyebrow">Sales</p><p>Cold calling · objection handling · pipeline management · Salesforce · Five9 · Gong · HubSpot</p></div>
+        <div><p class="eyebrow">Education</p><p>Computer science and computer engineering coursework at the University of Kansas and Wichita State</p></div>
       </div>
-      <div class="cta" style="margin-top:32px"><a class="btn pink" href="https://www.linkedin.com/in/calebzinabu/">LinkedIn</a></div>
     </div>
   </section>
 
-
-  <section class="sec" style="padding-top:8px">
+  <section class="contact">
     <div class="wrap">
-      <div class="mini-cta"><h2>I make games too.</h2><a class="btn" href="games.html">See the games</a></div>
+      <h2>I make games too.</h2>
+      <p>A full-loot war game in Godot 4 and two browser games with online co-op.</p>
+      <div class="cta"><a class="btn primary" href="games.html">See the games</a><a class="btn" href="index.html#contact">Contact</a></div>
     </div>
   </section>
 </main>
