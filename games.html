@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Caleb Zinabu · Games</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Verge, a full-loot PvPvE war game Caleb Zinabu is building in Godot 4, plus Neon Trench and Power Trip, two browser games built with Three.js.">
+<meta name="description" content="Verge, a full-loot PvPvE war game Caleb Zinabu is building in Godot 4, plus Kiru Gate (formerly Neon Trench) and Power Trip, two browser games built with Three.js.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -181,7 +181,7 @@ section.wrap.intro{width:calc(100% - 40px);max-width:calc(76rem - 40px)}
   <section class="wrap intro">
     <h1>Games</h1>
     <div>
-      <p>Sci-fi is my favorite genre, so after work I build games. My main project is Verge, a full-loot war game in Godot 4 for Windows and Linux. I also build two browser games with Three.js, where every ship, character and sound is generated in code. Both are playable online and as Windows apps.</p>
+      <p>Sci-fi is my favorite genre, so after work I build games. My biggest game is Verge, a full-loot war game in Godot 4 for Windows and Linux. I also build two browser games with Three.js, where every ship, character and sound is generated in code. Both are playable online and as Windows apps.</p>
       <p class="meta">3 games · Windows, Linux and the browser</p>
     </div>
   </section>
@@ -189,7 +189,7 @@ section.wrap.intro{width:calc(100% - 40px);max-width:calc(76rem - 40px)}
   <div class="wrap">
     <div class="tabs" role="tablist" aria-label="Games">
       <a class="tab vg" role="tab" id="tab-verge" href="#verge" aria-controls="verge" aria-selected="true"><span class="art" aria-hidden="true"></span><div><b>Verge</b><span class="meta">PvPvE war game · In development</span></div></a>
-      <a class="tab nt" role="tab" id="tab-neon-trench" href="#neon-trench" aria-controls="neon-trench" aria-selected="false"><img src="img/nt-fleet.jpg" alt=""><div><b>Neon Trench</b><span class="meta">Flight combat · Co-op</span></div></a>
+      <a class="tab nt" role="tab" id="tab-kiru-gate" href="#kiru-gate" aria-controls="kiru-gate" aria-selected="false"><img src="img/kg-title.jpg" alt=""><div><b>Kiru Gate</b><span class="meta">Carrier flight combat · Co-op</span></div></a>
       <a class="tab pt" role="tab" id="tab-power-trip" href="#power-trip" aria-controls="power-trip" aria-selected="false"><img src="img/pt-hall.jpg" alt=""><div><b>Power Trip</b><span class="meta">Action · 3 heroes · Co-op</span></div></a>
     </div>
   </div>
@@ -205,10 +205,12 @@ section.wrap.intro{width:calc(100% - 40px);max-width:calc(76rem - 40px)}
           <p class="sub-h">About the game</p>
           <p class="lead">A full-loot war game across hand-built worlds that never stop fighting. Drop in with gear you are willing to lose, loot as long as you dare, and bank what you find. Die and everything you carried stays behind.</p>
           <ul class="feats">
-            <li>Six fighting worlds, from the open battlefield of Ashfront, where two bot armies fight over landmarks, to co-op valleys, a desert you salvage by vehicle and a sky fight over lava</li>
+            <li>Six fighting worlds: Ashfront, an open battlefield where two bot armies fight over landmarks, the co-op valleys of Frostline and the Spore Marsh, salvage runs across the Dune Sea, a sky fight over lava in the Basalt Rift, and races on Meridian</li>
             <li>Jetpacks, thruster boots and glide wings, plus a motorbike, hoverbike, rover, mech and jet you summon from your watch</li>
             <li>Guns and a directional melee system with blocks, parries and a special move for each blade</li>
-            <li>Your home base is the menu, and online a shared plaza leads to the raid worlds, shops, a clan hall and an arena</li>
+            <li>Your home base is the menu, and online the Concourse, a plaza shared by the whole server, leads to the raid worlds, shops, a clan hall and an arena</li>
+            <li>Shops, mastery and crafting, and a contract board that pays you for work you sign out with</li>
+            <li>A first art pass: worn concrete and rusted metal, photographed skies, weather and animated models</li>
             <li>A dedicated server decides every hit, death and pickup, and owns your stash</li>
           </ul>
         </div>
@@ -216,7 +218,7 @@ section.wrap.intro{width:calc(100% - 40px);max-width:calc(76rem - 40px)}
           <p class="sub-h">Specs</p>
           <dl class="specs">
             <div><dt>Genre</dt><dd>Full-loot PvPvE shooter</dd></div>
-            <div><dt>Worlds</dt><dd>6, plus a shared plaza</dd></div>
+            <div><dt>Worlds</dt><dd>6, plus the Concourse</dd></div>
             <div><dt>Multiplayer</dt><dd>Dedicated server (early test)</dd></div>
             <div><dt>Platforms</dt><dd>Windows, Linux</dd></div>
             <div><dt>Built with</dt><dd>Godot 4, GDScript</dd></div>
@@ -230,47 +232,45 @@ section.wrap.intro{width:calc(100% - 40px);max-width:calc(76rem - 40px)}
     </div>
   </article>
 
-  <article class="game nt" id="neon-trench" role="tabpanel" aria-labelledby="tab-neon-trench">
+  <article class="game nt" id="kiru-gate" role="tabpanel" aria-labelledby="tab-kiru-gate">
     <div class="wrap">
       <figure class="key">
-        <img src="img/nt-fleet.jpg" alt="A fleet battle in an asteroid field: the player's fighters and the carrier's destroyers against two enemy capital ships">
-        <figcaption class="over"><h2 id="nt-h">Neon Trench</h2><div class="right"><span class="meta">Flight combat · Free demo in your browser</span><a class="play" href="https://neon-trench.vercel.app/"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Play the demo</a></div></figcaption>
+        <img src="img/kg-fleet.jpg" alt="A fleet battle: HALCYON's wing against the enemy capital ships MAW and VESPER">
+        <figcaption class="over"><h2 id="kg-h">Kiru Gate</h2><div class="right"><span class="meta">Carrier flight combat · Free demo in your browser</span><a class="play" href="https://neon-trench.vercel.app/"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Play the demo</a></div></figcaption>
       </figure>
       <div class="sheet">
         <div class="pitch">
           <p class="sub-h">About the game</p>
-          <p class="lead">A cyberpunk flight game. You fly for the carrier Halcyon against the Helios-Kiru syndicate, from trench strikes and dogfights to fleet battles you command from the bridge.</p>
+          <p class="lead">Last carrier of the Rim. You fly for HALCYON in a war over the Kiru Gate, the door the Helios-Kiru syndicate owns, from trench runs and dogfights to fleet battles you command from the bridge.</p>
           <ul class="feats">
-            <li>A 22-operation campaign in five acts, with briefings, bonus objectives and a rank for every op</li>
-            <li>Walk the carrier Halcyon's deck between sorties, and command its fleet from the bridge mid-battle</li>
-            <li>Online co-op for up to four pilots, with the carrier's deck as the lobby</li>
-            <li>Four ships with their own cockpits, paint schemes and one upgrade shop for your ship and the fleet</li>
-            <li>Jump the carrier between star systems, each with its own sky, and watch five story cutscenes at the campaign's big moments</li>
-            <li>Survival, shareable contract missions, a skirmish builder and flight school</li>
+            <li>A 22-op campaign in five acts, with voiced briefings and debriefs, radio chatter and story cutscenes</li>
+            <li>Walk HALCYON's deck between sorties, and command the fleet from the bridge's holo-globe mid-battle</li>
+            <li>Fleet battles with line, screen and artillery ships, and an enemy admiral who reacts to your orders</li>
+            <li>Online co-op for up to four pilots, with HALCYON's deck as the lobby</li>
+            <li>Four hulls with their own cockpits, upgrades and paint, plus skirmish, flight school and three difficulty levels</li>
           </ul>
         </div>
         <div>
           <p class="sub-h">Specs</p>
           <dl class="specs">
-            <div><dt>Genre</dt><dd>Flight combat</dd></div>
-            <div><dt>Campaign</dt><dd>22 operations</dd></div>
-            <div><dt>Ships</dt><dd>4</dd></div>
+            <div><dt>Genre</dt><dd>Carrier flight combat</dd></div>
+            <div><dt>Campaign</dt><dd>22 ops in five acts</dd></div>
+            <div><dt>Ships</dt><dd>4 hulls</dd></div>
             <div><dt>Multiplayer</dt><dd>Online co-op, up to 4</dd></div>
             <div><dt>Controls</dt><dd>Mouse and keyboard, gamepad, touch</dd></div>
             <div><dt>Platforms</dt><dd>Browser (demo), Windows</dd></div>
             <div><dt>Built with</dt><dd>JavaScript, Three.js, Blender</dd></div>
           </dl>
           <div class="actions">
-            <a class="alt" href="https://dololegacy.itch.io/neon-trench">Full game on itch.io, $5</a>
+            <a class="alt" href="https://dololegacy.itch.io/kiru-gate">Full game on itch.io</a>
           </div>
-          <p class="note">The free browser demo has the prologue and Act I. The full campaign is the Windows app, $5 on itch.io, and a demo save carries over.</p>
+          <p class="note">Formerly Neon Trench. The free browser demo has the prologue and Act I. The full campaign is the Windows app, and a demo save carries over.</p>
         </div>
       </div>
-      <p class="sub-h" style="margin-top:48px;margin-bottom:0">Screenshots</p>
-      <div class="stills" style="margin-top:14px">
-        <figure><img src="img/nt-trench.jpg" alt="The cockpit view of a trench run, with glowing walls and the instrument panel" loading="lazy"><figcaption>Trench run, from the cockpit</figcaption></figure>
-        <figure><img src="img/nt-deck.jpg" alt="A pilot walking the carrier's bridge toward a holographic table" loading="lazy"><figcaption>The carrier's deck, the campaign hub</figcaption></figure>
-        <figure><img src="img/nt-hangar.jpg" alt="The hangar screen with a fighter on a lit pad and its stats" loading="lazy"><figcaption>The hangar: ships, upgrades and paint</figcaption></figure>
+      <div class="stills">
+        <figure><img src="img/kg-trench.jpg" alt="The cockpit view of a trench run, with glowing walls and the instrument panel" loading="lazy"><figcaption>Trench run, from the cockpit</figcaption></figure>
+        <figure><img src="img/kg-drift.jpg" alt="Fighters weaving through the Kiru Drift asteroid field" loading="lazy"><figcaption>Act V in the Kiru Drift</figcaption></figure>
+        <figure><img src="img/kg-bridge.jpg" alt="The command room's holo-globe showing the fleet" loading="lazy"><figcaption>Commanding the fleet from the holo-globe</figcaption></figure>
       </div>
     </div>
   </article>
@@ -309,8 +309,7 @@ section.wrap.intro{width:calc(100% - 40px);max-width:calc(76rem - 40px)}
           <p class="note">Best in Chrome or Edge on a desktop.</p>
         </div>
       </div>
-      <p class="sub-h" style="margin-top:48px;margin-bottom:0">Screenshots</p>
-      <div class="stills" style="margin-top:14px">
+      <div class="stills">
         <figure><img src="img/pt-duel.jpg" alt="A blade duel in a training room with a red-lit floor" loading="lazy"><figcaption>A duel in the training room</figcaption></figure>
         <figure><img src="img/pt-squad.jpg" alt="The armored gunner and his clan lined up on a night battlefield" loading="lazy"><figcaption>The gunner and his clan</figcaption></figure>
         <figure><img src="img/pt-raid.jpg" alt="A co-op raid: a hero with a glowing blade faces a boss in a purple-lit arena" loading="lazy"><figcaption>A co-op raid boss</figcaption></figure>
@@ -330,7 +329,7 @@ section.wrap.intro{width:calc(100% - 40px);max-width:calc(76rem - 40px)}
 <script>
 (function(){
   var tabs=[].slice.call(document.querySelectorAll('.tab')),panels=tabs.map(function(t){return document.getElementById(t.getAttribute('aria-controls'));});
-  function show(id,focus){var hit=false;tabs.forEach(function(t,i){var on=t.getAttribute('aria-controls')===id;if(on)hit=true;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;panels[i].hidden=!on;});
+  function show(id,focus){if(id==="neon-trench")id="kiru-gate";var hit=false;tabs.forEach(function(t,i){var on=t.getAttribute('aria-controls')===id;if(on)hit=true;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;panels[i].hidden=!on;});
     if(!hit)show('verge');}
   tabs.forEach(function(t,i){
     t.addEventListener('click',function(e){e.preventDefault();var id=t.getAttribute('aria-controls');show(id);try{history.replaceState(null,'','#'+id);}catch(_){location.hash=id;}});
