@@ -4,79 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Caleb Zinabu</title>
-<meta name="description" content="Caleb Zinabu, Wichita, KS. AI tools, browser games and Verge, a war game in Godot 4.">
+<meta name="description" content="Caleb Zinabu, Wichita, KS. AI tools, a local AI assistant, browser games and Verge, a war game in Godot 4.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="name" href="index.html">Caleb Zinabu</a>
-    <nav aria-label="Pages"><a href="work.html">Work</a><a href="games.html">Games</a><a href="index.html#contact">Contact</a></nav>
+    <nav aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="work.html">Work</a><a href="games.html">Games</a><a href="index.html#contact">Contact</a></nav>
   </div>
 </header>
 
-<main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <p class="pill"><span class="dot"></span>Now building Verge in Godot 4</p>
-        <h1>I build AI tools <span class="muted">and games.</span></h1>
-        <p class="lede">I'm Caleb, a developer in Wichita, KS. I make AI tools for problems I run into at work, browser games with online co-op, and a full-loot war game. Most of it is live and open source.</p>
-        <div class="cta">
-          <a class="btn primary" href="work.html">View projects</a>
-          <a class="btn" href="https://github.com/czinabu">GitHub</a>
-        </div>
-        <dl class="facts">
-          <div><dt>3</dt><dd>games</dd></div>
-          <div><dt>4</dt><dd>AI tools</dd></div>
-          <div><dt>4</dt><dd>live demos</dd></div>
-        </dl>
-      </div>
-      <div class="collage" aria-hidden="true">
-        <img class="c1" src="img/nt-fleet.jpg" alt="">
-        <img class="c2" src="img/pt-raid.jpg" alt="">
-        <img class="c3" src="img/nt-trench.jpg" alt="">
-      </div>
+<main class="wrap grid">
+  <section class="b intro span2">
+    <div>
+      <span class="tag">Developer · Wichita, KS</span>
+      <h1>I build <span class="grad">AI tools</span> and games.</h1>
+      <p class="lede">I'm Caleb. I make AI tools for problems I run into at work, a local AI assistant, browser games with online co-op, and a full-loot war game in Godot 4.</p>
     </div>
+    <div class="btns" style="margin-top:0"><a class="btn" href="work.html">See projects</a><a class="btn light" href="https://github.com/czinabu">GitHub</a></div>
   </section>
 
-  <section class="band" id="games">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="eyebrow">Games</p><h2>Games I'm building</h2></div><a href="games.html">All games →</a></div>
-      <div class="showcase">
-        <a class="tile big" href="games.html#verge"><span class="art" role="img" aria-label="Verge title card: a dusk sky over a ridge line"></span><div class="cap"><p class="eyebrow">Godot 4 · In development</p><h3>Verge</h3><p>A full-loot PvPvE war game for Windows and Linux with six worlds, vehicles and a dedicated server.</p></div></a>
-        <a class="tile" href="games.html#neon-trench"><img src="img/nt-trench.jpg" alt="Neon Trench: a trench run from the cockpit" loading="lazy"><div class="cap"><p class="eyebrow">Three.js · Free demo</p><h3>Neon Trench</h3><p>Trench runs, dogfights and fleet battles across a 22-op campaign.</p></div></a>
-        <a class="tile" href="games.html#power-trip"><img src="img/pt-squad.jpg" alt="Power Trip: a hero and his clan on a night battlefield" loading="lazy"><div class="cap"><p class="eyebrow">Three.js · Online co-op</p><h3>Power Trip</h3><p>Third-person action with three heroes and co-op for four.</p></div></a>
-      </div>
-    </div>
-  </section>
+  <a class="b verge on-dark span2" href="games.html#verge" aria-label="Verge, a full-loot war game in development">
+    <span class="tag" style="position:relative">In development · Godot 4</span>
+    <h2>Verge</h2>
+    <p>A full-loot PvPvE war game for Windows and Linux with six worlds, summonable vehicles and a dedicated server.</p>
+  </a>
 
-  <section class="sec">
-    <div class="wrap">
-      <div class="sec-head"><div><p class="eyebrow">Tools</p><h2>AI tools for real work</h2></div><a href="work.html">Details →</a></div>
-      <div class="tools">
-        <article class="tool"><span class="mark m1">R</span><h3>Rolevisor</h3><p>Rewrites a resume for a specific job posting, scores keywords before and after, and searches live openings.</p><p class="stack">Next.js · TypeScript · Claude API</p><div class="links"><a href="https://rolevisor.vercel.app">Live demo</a><a href="https://github.com/czinabu/rolevisor">Code</a></div></article>
-        <article class="tool"><span class="mark m2">I</span><h3>Inroad</h3><p>Drafts sales outreach, tracks follow-ups, and handles objections on live calls, even offline.</p><p class="stack">JavaScript · Node.js · Claude API</p><div class="links"><a href="https://inroad-outreach.vercel.app/">Live demo</a><a href="https://github.com/czinabu/inroad-outreach">Code</a></div></article>
-        <article class="tool"><span class="mark m3">D</span><h3>Doc generator</h3><p>Writes documentation for Python code using a model on your own machine.</p><p class="stack">Python · FastAPI · Ollama</p><div class="links"><a href="https://github.com/czinabu/code-documentation-generator">Code</a></div></article>
-        <article class="tool"><span class="mark m4">F</span><h3>Refactor dashboard</h3><p>Suggests cleaner Python, locally, so the code never leaves your machine.</p><p class="stack">Python · FastAPI · Ollama</p><div class="links"><a href="https://github.com/czinabu/local-refactor-dashboard">Code</a></div></article>
-      </div>
-    </div>
-  </section>
+  <a class="b img" href="games.html#neon-trench"><img src="img/nt-trench.jpg" alt="Neon Trench: a trench run from the cockpit" loading="lazy"><div class="cap"><span class="tag">Free demo</span><h3>Neon Trench</h3></div></a>
 
-  <section class="contact" id="contact">
-    <div class="wrap"><div class="panel">
-      <h2>Get in touch</h2>
-      <p>Questions about a project, feedback on a game, or an idea you want to build? Send me a note.</p>
-      <div class="cta">
-        <button class="btn primary" type="button" data-copy>czinabu@gmail.com</button>
-        <a class="btn" href="https://www.linkedin.com/in/calebzinabu/">LinkedIn</a>
-        <a class="btn" href="https://github.com/czinabu">GitHub</a>
-        <span id="copied" aria-live="polite"></span>
-      </div>
-    </div></div>
+  <a class="b dennis on-dark span2" href="work.html#dennis">
+    <span class="tag">Now building · Private</span>
+    <div><h2>D.E.N.N.I.S.</h2><p>A personal AI assistant for Windows that runs on local models by default. It routes each ask to the best installed model, keeps notes and memory, talks with an on-device voice, and has a phone companion.</p><p class="meta">Python · React · TypeScript · Tauri · Source private for now</p></div>
+  </a>
+
+  <a class="b img" href="games.html#power-trip"><img src="img/pt-raid.jpg" alt="Power Trip: a co-op raid against a boss" loading="lazy"><div class="cap"><span class="tag">Online co-op</span><h3>Power Trip</h3></div></a>
+
+  <a class="b tool mint" href="https://rolevisor.vercel.app"><div class="head"><span class="tag">Job search</span><span class="go" aria-hidden="true">↗</span></div><h3>Rolevisor</h3><p>Tailors a resume to a job posting, scores keywords and searches live openings.</p></a>
+  <a class="b tool lilac" href="https://inroad-outreach.vercel.app/"><div class="head"><span class="tag">Sales</span><span class="go" aria-hidden="true">↗</span></div><h3>Inroad</h3><p>Outreach drafts, follow-ups and a live-call objection handler.</p></a>
+  <a class="b tool" href="https://github.com/czinabu/code-documentation-generator"><div class="head"><span class="tag">Local AI</span><span class="go" aria-hidden="true">↗</span></div><h3>Doc generator</h3><p>Documents Python code with a model on your own machine.</p></a>
+  <a class="b tool" href="https://github.com/czinabu/local-refactor-dashboard"><div class="head"><span class="tag">Local AI</span><span class="go" aria-hidden="true">↗</span></div><h3>Refactor dashboard</h3><p>Suggests cleaner Python without the code leaving your machine.</p></a>
+
+  <section class="b contact span4" id="contact">
+    <div><h2>Have an idea? Let's talk.</h2><p>Questions about a project, feedback on a game, or something to build together.</p></div>
+    <div class="btns"><button class="btn" type="button" data-copy>czinabu@gmail.com</button><a class="btn dim" href="https://www.linkedin.com/in/calebzinabu/">LinkedIn</a><span id="copied" aria-live="polite"></span></div>
   </section>
 </main>
 
@@ -86,11 +60,11 @@
 
 <script>
 (function(){
-  var out=document.getElementById('copied'),email='czinabu@gmail.com';
-  document.querySelectorAll('[data-copy]').forEach(function(b){
-    b.addEventListener('click',function(){
-      function done(){out.textContent='Email copied';}
-      function fail(){out.textContent='Email: '+email;}
+  var out=document.getElementById("copied"),email="czinabu@gmail.com";
+  document.querySelectorAll("[data-copy]").forEach(function(b){
+    b.addEventListener("click",function(){
+      function done(){out.textContent="Email copied";}
+      function fail(){out.textContent="Email: "+email;}
       if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(email).then(done,fail);}else{fail();}
     });
   });
